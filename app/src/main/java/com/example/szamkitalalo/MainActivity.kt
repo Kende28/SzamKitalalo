@@ -62,6 +62,7 @@ fun Kitalalo() {
         verticalArrangement = Arrangement.Center
     )
     {
+        Text("Élet: "+ elet)
         TextField(
             value = tipp.toString(),
             onValueChange = {
